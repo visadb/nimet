@@ -2,7 +2,11 @@
 # -*- coding: utf-8 -*-
 
 import csv
+import json
 import os
+import re
+import subprocess
+import urllib.parse
 
 def read_names(filename):
     with open(filename) as f:
@@ -63,17 +67,33 @@ def laske_nimen_yleisyys_alkaen_2010(nimipalvelu_data):
     naiset_min, naiset_max = tuple_sum([nimipalveluyleisyyden_minimi_ja_maksimi(d) for d in [nimipalvelu_data[1], nimipalvelu_data[3]]])
     return muotoile_vaihteluvali(naiset_min, naiset_max), muotoile_vaihteluvali(miehet_min, miehet_max)
 
+def muotoile_nimipalvelun_lukumaara(lukumaara):
+    return "alle 5" if int(lukumaara) < 0 else lukumaara  # nimipalvelu esittää alle viiden lukumäärät negatiivisina
+
+def hae_nimen_yleisyysdata_nimipalvelusta(nimi):
+    """Palauttaa nimen lukumäärät vuosikymmenittäin muodossa {alkuvuosi: (miehiä, naisia)} tai None jos haku epäonnistui."""
+    url = "https://nimipalvelu.dvv.fi/etunimihaku?nimi=" + urllib.parse.quote(nimi)
+    html = subprocess.run(["curl", "-s", url], capture_output=True, text=True).stdout
+    # Next.js upottaa hakutuloksen sivuun self.__next_f.push-kutsuina, joiden sisältä löytyy kuvaajan data
+    payload = "".join(json.loads('"' + osa + '"') for osa in re.findall(r'self\.__next_f\.push\(\[1,"((?:[^"\\]|\\.)*)"\]\)', html))
+    vuosikymmenet = re.findall(r'\{"years":\{"type":"string","value":"(\d{4})–\d{4}"\},"men":\{"type":"numeric","values":\[(-?\d+)\]\},"women":\{"type":"numeric","values":\[(-?\d+)\]\}', payload)
+    if not vuosikymmenet:
+        return None
+    return {int(alkuvuosi): (muotoile_nimipalvelun_lukumaara(miehet), muotoile_nimipalvelun_lukumaara(naiset)) for alkuvuosi, miehet, naiset in vuosikymmenet}
+
 def hae_nimen_yleisyysdata_alkaen_2010_nimipalvelusta(nimi):
     cache_file_path = f"nimipalvelu_cache/{nimi}"
     if os.path.isfile(cache_file_path) and os.path.getsize(cache_file_path) > 0:
         with open(cache_file_path) as f:
             return [l for l in f.read().split("\n") if l]
     else:
-        data = os.popen(f"curl -s 'https://verkkopalvelu.vrk.fi/nimipalvelu/nimipalvelu_etunimihaku.asp?L=1' --data-raw 'nimi={nimi}&submit2=HAE'|grep -A12 -e '^2010-19' -e '^2020-'|sed -n -e 5p -e 9p -e 19p -e 23p").read()
-        if not data.strip():
-            return None  # haku epäonnistui (esim. ei verkkoa), ei tallenneta välimuistiin
+        vuosikymmenet = hae_nimen_yleisyysdata_nimipalvelusta(nimi)
+        if vuosikymmenet is None:
+            return None  # haku epäonnistui (esim. ei verkkoa tai tuntematon nimi), ei tallenneta välimuistiin
+        miehet_2010, naiset_2010 = vuosikymmenet.get(2010, ("0", "0"))
+        miehet_2020, naiset_2020 = vuosikymmenet.get(2020, ("0", "0"))
         with open(cache_file_path, "w") as f:
-            f.write(data)
+            f.write("\n".join([miehet_2010, naiset_2010, miehet_2020, naiset_2020]) + "\n")
         return hae_nimen_yleisyysdata_alkaen_2010_nimipalvelusta(nimi)
 
 header = f"{'Nimi':6} {'Naisia':6} {'Miehiä':6} {'Naisia 2010-':>12} {'Miehiä 2010-':>12}"
