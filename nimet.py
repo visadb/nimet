@@ -36,7 +36,7 @@ poissulkevat_suotimet = [
     lambda n, yleisyys: yleisyys[0] < 20 or yleisyys[0] >= 7200,  # liian harvinaiset ja suositut pois
     lambda n, yleisyys: yleisyys[1] > 3 * yleisyys[0],  # miehiä paljon enemmän kuin naisia
     lambda n, _: len(n) < 3 or len(n) > 6,  # lyhyet ja pitkät pois
-    lambda n, _: n[0].lower() in "hjr",  # Kielletyt alkukirjaimet
+    lambda n, _: n[0].lower() in "r",  # Kielletyt alkukirjaimet
     lambda n, _: n[-1] in konsonantit,  # päättyy konsonanttiin
     lambda n, _: any(c in n.lower() for c in "bcdéfgqwxzyöäå"),  # kielletyt kirjaimet
     lambda n, _: any(s in n.lower() for s in ["kk", "ll", "pp", "rn", "rr", "tt"]),  # kielletyt kirjainyhdistelmät
