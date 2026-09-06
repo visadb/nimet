@@ -25,8 +25,8 @@ konsonantit = "bcdfghjklmnpqrstvwxz"
 erikseen_sallitut = set([
 ])
 
-poissuljetut = set([
-])
+with open("poissuljetut.txt") as f:
+    poissuljetut = set([nimi.strip() for nimi in f.readlines() if nimi.strip()])
 
 sallivat_suotimet = [
     lambda n, _: n in erikseen_sallitut,  # erikseen sallitut

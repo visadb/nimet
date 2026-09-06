@@ -21,7 +21,7 @@ Aisha     392      0          417            0
 Aisla      59      0           69            0
 Aivi       49      0           27            0
 Ajla       31      0           41            0
-Alaa       25     54           37        23-26
+Alaa       25     54           57           41
 Alana      31      0           52            0
 Alea       28      0           63            0
 Alena     140      0           77            0
@@ -42,7 +42,7 @@ Alva     1075      9         1706          2-8
 Alvina     30      0           85            0
 Amalia    800      0         4204            0
 Amalie     22      0           74            0
-Amani      41     17           37           14
+Amani      41     17           44           21
 Amela      25      0           28            0
 Amelia    874      5         2705            0
 Amelie    436      0         1324            0
@@ -224,9 +224,9 @@ Israa      31      0           22            0
 Iuliia     92      0           22            0
 Ivana      26      0           43            0
 Kaari      54      0           15            0
-Kaiho      25     23          2-8          2-8
+Kaiho      25     23          2-8          6-9
 Kaiju      43      0          1-4          1-4
-Kaino     395    366           35           63
+Kaino     395    366           44           75
 Kaisla   1284      5          994            0
 Kaisli     44      0            7            0
 Kaisu    3219      0           93            0
@@ -269,8 +269,8 @@ Krisse     31     16          1-4          1-4
 Krista   4848      0          274            0
 Kristi     27      0          2-8          2-8
 Ksenia    240      0           84            0
-Kuu        20     25        15-18        12-15
-Kuura      75    129           51           86
+Kuu        20     25           19           20
+Kuura      75    129           64          128
 Lahja    2008     31          990          2-8
 Laia       21      0           23            0
 Laila    3285      0          532            0
@@ -601,7 +601,7 @@ Sarika     40      0            7            0
 Sarina     70      0           60            0
 Sarita    601      0           34            0
 Sasa       22     31          2-8          2-8
-Sasha      34     86        14-17           21
+Sasha      34     86           26           24
 Saskia     98      0           57            0
 Sea        20      0           26            0
 Seea       39      0           65            0
@@ -753,7 +753,7 @@ Tua       440      0           53            0
 Tuana      30      0           55          2-8
 Tuike      95      0           34            0
 Tuire    1823      0          2-8          2-8
-Tuisku    126    211           39          110
+Tuisku    126    211           51          127
 Tuomi      44      0           28          2-8
 Tuovi    1131     36           96          2-8
 Tupu       24      0          1-4          1-4
@@ -797,7 +797,7 @@ Viena     833      0         1061            0
 Vienna    118      0          256            0
 Vieno    1757    120         1222           30
 Viia      190      0          170            0
-Viima      47     66           42           62
+Viima      47     66           50           75
 Viivi    6540      0         2611          1-4
 Viivia     21      0           43            0
 Vilina     48      0          109            0
