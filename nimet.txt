@@ -8,14 +8,11 @@ Aini     1780      0         1008            0
 Alina    3685      0         5965            0
 Alisa    4316      0         5059            0
 Anika      57      0           45            0
-Anissa     25      0           17            0
 Anita    6273      0          748            0
 Annu      788      0           91            0
-Assi      414      0           92            0
 Auli     3633      5           93            0
 Eevi     4888      0         4816            0
 Eili       29      0           21            0
-Eimi      123      0          150            0
 Eini     1420      0          363            0
 Elisa    5526      0         1917            0
 Elna      543      0          550            0
@@ -28,13 +25,10 @@ Heini    3466      0          224            0
 Henni    1177      0          335          1-4
 Heta     1818      0          416            0
 Inka     4947      0         1706            0
-Inna     1102      0         1044            0
 Iona       27      0           55          1-4
 Janika   1972      0          145            0
 Janina   2882      0          291            0
 Janita   1717      0           71            0
-Janna    1626      0          503            0
-Janni     951      7          507            0
 Kata      145      0           29            0
 Kuu        20     25           19           20
 Laine      34     11           17          2-8
@@ -63,9 +57,8 @@ Seela    2065      0         2459            0
 Selja     651      0          617            0
 Silja    5411      0         1590            0
 Silmu      58      7           36          1-4
-Taika    1110      0         1190          2-8
 Taimi    2859      0         1326            0
 Tonja      48      0            0            0
 Tuuli    3397      0         1228          1-4
 Vilja    2306      0         1994          1-4
-Yhteensä 68 nimeä
+Yhteensä 61 nimeä

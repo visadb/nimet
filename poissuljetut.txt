@@ -38,6 +38,7 @@ Ania
 Aniela
 Anina
 Anisa
+Anissa
 Anki
 Annele
 Anneli
@@ -48,11 +49,12 @@ Asia
 Asli
 Asma
 Asmaa
+Assi
 Asta
 Athena
 Aula
-Auni
 Aune
+Auni
 Ava
 Avelia
 Aviva
@@ -60,6 +62,7 @@ Eea
 Eela
 Eena
 Eetla
+Eimi
 Eine
 Eja
 Ela
@@ -131,6 +134,7 @@ Ilta
 Immi
 Impi
 Ina
+Inna
 Inessa
 Ioulia
 Isa
@@ -140,6 +144,8 @@ Ivana
 Jamila
 Jamina
 Jana
+Janna
+Janni
 Jane
 Janine
 Jasmi
@@ -462,6 +468,7 @@ Svea
 Taava
 Taija
 Taiju
+Taika
 Taisa
 Taisia
 Talia
