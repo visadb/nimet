@@ -1,0 +1,18 @@
+[packs]
+alpine = { version = "1", args = { allow-apk = true } }
+claude = { version = "2", args = { acp = false } }
+git = { version = "1" }
+nodejs = { version = "1", args = { allow-npm = true, node-version = "lts" } }
+python = { version = "1", args = { allow-pypi = true, python-version = "latest" } }
+"~airlock-claude" = {}
+
+[clipboard]
+copy = true
+paste = false
+[vm.image]
+insecure = false
+name = "alpine:latest@sha256:1829893486be257df5049ab3b7fc95afbd0fc09d89803cbc580bda1ba5386b29"
+pull-policy = "if-not-present"
+resolution = "registry"
+
+[vm]
