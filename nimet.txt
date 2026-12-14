@@ -2,23 +2,17 @@ Nimi   Naisia Miehiä Naisia 2010- Miehiä 2010-
 ----------------------------------------------
 Aamu      791      7          992          1-4
 Aava     2768      0         4860            0
-Aiju       29      0          2-8          2-8
 Aile       27      0           47            0
 Aimi       80      0          119            0
 Aini     1780      0         1008            0
 Alina    3685      0         5965            0
 Alisa    4316      0         5059            0
-Alissa    600      0         1167            0
-Amalia    800      0         4204            0
 Anika      57      0           45            0
 Anissa     25      0           17            0
 Anita    6273      0          748            0
 Annu      788      0           91            0
-Ansku      21      0            0            0
 Assi      414      0           92            0
-Asta     3724      0          409            0
 Auli     3633      5           93            0
-Aune     5233      0         1104            0
 Eevi     4888      0         4816            0
 Eili       29      0           21            0
 Eimi      123      0          150            0
@@ -74,4 +68,4 @@ Taimi    2859      0         1326            0
 Tonja      48      0            0            0
 Tuuli    3397      0         1228          1-4
 Vilja    2306      0         1994          1-4
-Yhteensä 74 nimeä
+Yhteensä 68 nimeä
