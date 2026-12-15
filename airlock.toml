@@ -16,3 +16,6 @@ pull-policy = "if-not-present"
 resolution = "registry"
 
 [vm]
+
+[network.rules.nimipalvelu]
+allow = ["nimipalvelu.dvv.fi:443"]
