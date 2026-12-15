@@ -23,29 +23,50 @@ nimet = {nimi: (naiset, nimi in miesten_nimet and miesten_nimet[nimi] or 0) for 
 konsonantit = "bcdfghjklmnpqrstvwxz"
 
 erikseen_sallitut = set([
+    "Papu",
 ])
 
 with open("poissuljetut.txt") as f:
     poissuljetut = set([nimi.strip() for nimi in f.readlines() if nimi.strip()])
 
+def kielletyt_osat(n, osat):
+    return [o for o in osat if o in n.lower()]
+
+# Jokainen suodin palauttaa syyn merkkijonona, jos se osuu nimeen, ja muuten None.
 sallivat_suotimet = [
-    lambda n, _: n in erikseen_sallitut,  # erikseen sallitut
+    lambda n, _: "erikseen sallittu" if n in erikseen_sallitut else None,
 ]
 
 poissulkevat_suotimet = [
-    lambda n, yleisyys: yleisyys[0] < 20 or yleisyys[0] >= 7200,  # liian harvinaiset ja suositut pois
-    lambda n, yleisyys: yleisyys[1] > 3 * yleisyys[0],  # miehiä paljon enemmän kuin naisia
-    lambda n, _: len(n) < 3 or len(n) > 6,  # lyhyet ja pitkät pois
-    lambda n, _: n[-1] in konsonantit,  # päättyy konsonanttiin
-    lambda n, _: n.lower().endswith("ie"),  # päättyy ie
-    lambda n, _: any(c in n.lower() for c in "bcdéfgqrwxzyöäå"),  # kielletyt kirjaimet
-    lambda n, _: any(s in n.lower() for s in ["ii", "kk", "ll", "pp", "sh", "tt"]),  # kielletyt kirjainyhdistelmät
-    lambda n, _: n in poissuljetut,  # poissuljetut
+    lambda n, y: f"liian harvinainen ({y[0]} < 20)" if y[0] < 20 else None,
+    lambda n, y: f"liian suosittu ({y[0]} >= 7200)" if y[0] >= 7200 else None,
+    lambda n, y: f"miehiä paljon enemmän kuin naisia ({y[1]} > 3 * {y[0]})" if y[1] > 3 * y[0] else None,
+    lambda n, _: f"liian lyhyt ({len(n)} < 3)" if len(n) < 3 else None,
+    lambda n, _: f"liian pitkä ({len(n)} > 6)" if len(n) > 6 else None,
+    lambda n, _: f"päättyy konsonanttiin ({n[-1]})" if n[-1] in konsonantit else None,
+    lambda n, _: "päättyy ie" if n.lower().endswith("ie") else None,
+    lambda n, _: (k := kielletyt_osat(n, "bcdéfgqrwxzyöäå")) and f"kielletty kirjain ({', '.join(k)})" or None,
+    lambda n, _: (k := kielletyt_osat(n, ["ii", "kk", "ll", "pp", "sh", "tt"])) and f"kielletty kirjainyhdistelmä ({', '.join(k)})" or None,
+    lambda n, _: "poissuljettu (poissuljetut.txt)" if n in poissuljetut else None,
 ]
 
-filtered = {nimi: yleisyys for nimi, yleisyys in nimet.items()
-            if any(f(nimi, yleisyys) for f in sallivat_suotimet)
-            or all(not f(nimi, yleisyys) for f in poissulkevat_suotimet)}
+def tee_paatos(nimi, yleisyys):
+    """Palauttaa (mukana, syyt), missä syyt sisältää kaikki nimeen osuneet sallivat ja poissulkevat suotimet."""
+    sallivat_syyt = [syy for f in sallivat_suotimet if (syy := f(nimi, yleisyys))]
+    poissulkevat_syyt = [syy for f in poissulkevat_suotimet if (syy := f(nimi, yleisyys))]
+    mukana = bool(sallivat_syyt) or not poissulkevat_syyt
+    syyt = sallivat_syyt + poissulkevat_syyt or ["ei poissulkevia syitä"]
+    return mukana, syyt
+
+paatokset = {nimi: tee_paatos(nimi, yleisyys) for nimi, yleisyys in nimet.items()}
+
+with open("päätökset.csv", "w", newline="") as f:
+    kirjoittaja = csv.writer(f)
+    kirjoittaja.writerow(["nimi", "mukana", "syyt"])
+    for nimi, (mukana, syyt) in sorted(paatokset.items()):
+        kirjoittaja.writerow([nimi, mukana, "; ".join(syyt)])
+
+filtered = {nimi: yleisyys for nimi, yleisyys in nimet.items() if paatokset[nimi][0]}
 
 def tuple_sum(tuples):
     return tuple(sum(zipped) for zipped in zip(*tuples))
