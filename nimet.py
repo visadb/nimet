@@ -46,7 +46,7 @@ poissulkevat_suotimet = [
     lambda n, _: f"päättyy konsonanttiin ({n[-1]})" if n[-1] in konsonantit else None,
     lambda n, _: "päättyy ie" if n.lower().endswith("ie") else None,
     lambda n, _: (k := kielletyt_osat(n, "bcdéfgqrwxzyöäå")) and f"kielletty kirjain ({', '.join(k)})" or None,
-    lambda n, _: (k := kielletyt_osat(n, ["ii", "kk", "ll", "pp", "sh", "tt"])) and f"kielletty kirjainyhdistelmä ({', '.join(k)})" or None,
+    lambda n, _: (k := kielletyt_osat(n, ["ii", "kk", "pp", "sh", "tt"])) and f"kielletty kirjainyhdistelmä ({', '.join(k)})" or None,
     lambda n, _: "poissuljettu (poissuljetut.txt)" if n in poissuljetut else None,
 ]
 

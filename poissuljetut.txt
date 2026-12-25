@@ -38,6 +38,8 @@ Alita
 Alivia
 Alja
 Aljona
+Alla
+Alli
 Alma
 Almina
 Alona
@@ -97,7 +99,9 @@ Auni
 Ava
 Ave
 Avelia
+Avella
 Avesta
+Avilla
 Aviva
 Eea
 Eela
@@ -123,6 +127,7 @@ Elise
 Elisia
 Elissa
 Elke
+Ellu
 Elma
 Elmi
 Eloise
@@ -136,6 +141,7 @@ Emelia
 Emila
 Emili
 Emilja
+Emilla
 Emina
 Emine
 Ena
@@ -155,6 +161,7 @@ Etna
 Eva
 Eve
 Evelia
+Evella
 Evena
 Evi
 Evia
@@ -163,6 +170,7 @@ Hala
 Halima
 Halimo
 Halina
+Halla
 Hana
 Hanaa
 Hanane
@@ -180,12 +188,16 @@ Hele
 Helene
 Helina
 Helka
+Hella
+Helle
+Helli
 Helma
 Helpi
 Helvi
 Henja
 Hila
 Hilja
+Hille
 Hilma
 Hilpe
 Hilpi
@@ -223,6 +235,7 @@ Ioulia
 Isa
 Isatou
 Isela
+Isella
 Isla
 Iva
 Ivana
@@ -245,6 +258,7 @@ Jeela
 Jeena
 Jelena
 Jelina
+Jella
 Jemima
 Jemina
 Jena
@@ -255,6 +269,7 @@ Jenita
 Jessi
 Jia
 Jila
+Jilla
 Jina
 Jinka
 Jinna
@@ -262,6 +277,7 @@ Joana
 Joanna
 Joanne
 Joela
+Joella
 Jolana
 Jolina
 Joline
@@ -292,6 +308,7 @@ Kaisli
 Kaisu
 Kaja
 Kajsa
+Kalla
 Kamila
 Kaneli
 Kate
@@ -317,6 +334,7 @@ Laila
 Laimi
 Laina
 Lala
+Lalla
 Lamia
 Lana
 Lani
@@ -347,6 +365,8 @@ Lila
 Lili
 Lilia
 Lilija
+Lilla
+Lilli
 Lilo
 Lina
 Line
@@ -396,6 +416,9 @@ Malia
 Maliha
 Malika
 Malina
+Malla
+Malle
+Mallu
 Malou
 Malva
 Mana
@@ -422,6 +445,7 @@ Melike
 Melina
 Melisa
 Melita
+Mella
 Menna
 Menni
 Mesi
@@ -439,6 +463,8 @@ Mili
 Milia
 Milina
 Milka
+Mille
+Milli
 Milma
 Milona
 Milou
@@ -464,6 +490,8 @@ Misa
 Miski
 Moa
 Moe
+Molla
+Molli
 Monia
 Monika
 Monja
@@ -514,6 +542,7 @@ Nela
 Nele
 Neli
 Nelia
+Nelle
 Nelma
 Nelmi
 Nemi
@@ -530,6 +559,7 @@ Nia
 Nika
 Nike
 Nila
+Nilla
 Nimo
 Ninja
 Ninna
@@ -539,6 +569,8 @@ Nisa
 Nita
 Noela
 Noelia
+Noella
+Noelle
 Noemi
 Nola
 Nomi
@@ -568,11 +600,13 @@ Pamela
 Pami
 Paola
 Peeta
+Pella
 Penni
 Pepita
 Piela
 Pieta
 Pike
+Pille
 Pinja
 Pioni
 Pipa
@@ -590,6 +624,8 @@ Sakina
 Salima
 Salina
 Salka
+Salla
+Salli
 Salma
 Salme
 Salome
@@ -618,6 +654,7 @@ Selena
 Selene
 Selia
 Selina
+Sella
 Selma
 Sema
 Sena
@@ -634,6 +671,7 @@ Sienna
 Sila
 Silje
 Silke
+Silla
 Silpa
 Silva
 Silve
@@ -653,6 +691,7 @@ Sissi
 Sita
 Sivi
 Sivia
+Smilla
 Sohvi
 Soila
 Soile
@@ -667,6 +706,7 @@ Soma
 Sona
 Sonia
 Sophia
+Stella
 Stina
 Sue
 Suha
@@ -702,6 +742,9 @@ Teela
 Teija
 Teiju
 Tekla
+Tella
+Telle
+Tellu
 Telma
 Tesla
 Tessa
@@ -719,6 +762,8 @@ Tiana
 Tianna
 Tilhi
 Tilja
+Tilla
+Tilli
 Tilma
 Tilta
 Tiltu
@@ -756,6 +801,7 @@ Tuuve
 Tuva
 Uliana
 Uljana
+Ulli
 Ulpu
 Uma
 Una
@@ -767,6 +813,7 @@ Usva
 Utu
 Uuna
 Vainia
+Valla
 Valma
 Valpu
 Vanamo
@@ -779,6 +826,7 @@ Vea
 Veea
 Veela
 Veena
+Vella
 Velma
 Venja
 Venna
@@ -791,6 +839,7 @@ Viena
 Vienna
 Vieno
 Vilina
+Villa
 Vilna
 Vineta
 Vinja
@@ -804,3 +853,4 @@ Vivia
 Vivika
 na
 Áile
+Ülle
