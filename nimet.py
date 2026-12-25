@@ -38,7 +38,7 @@ sallivat_suotimet = [
 ]
 
 poissulkevat_suotimet = [
-    lambda n, y: f"liian harvinainen ({y[0]} < 20)" if y[0] < 20 else None,
+    lambda n, y: f"liian harvinainen ({y[0]} < 10)" if y[0] < 10 else None,
     lambda n, y: f"liian suosittu ({y[0]} >= 7200)" if y[0] >= 7200 else None,
     lambda n, y: f"miehiä paljon enemmän kuin naisia ({y[1]} > 3 * {y[0]})" if y[1] > 3 * y[0] else None,
     lambda n, _: f"liian lyhyt ({len(n)} < 3)" if len(n) < 3 else None,
